@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UserSecretsId>dotnet-Dashed-e1bd72ad-01b6-4339-a936-5572523fe984</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="MakeITeasy.QuartzNetAdminUI" Version="1.0.1" />
+        <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.2"/>
+        <PackageReference Include="Quartz.AspNetCore" Version="3.16.1" />
+        <PackageReference Include="Quartzmon" Version="1.0.5" />
+        <PackageReference Include="Quartzmon.Plugins.RecentHistory" Version="1.0.5" />
+    </ItemGroup>
+</Project>
